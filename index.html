@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10101a"><title>هدية صغيرة</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 15%,#292447 0,#151522 42%,#0b0b12 100%);color:#f5f0ff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+.card{width:min(100%,560px);padding:clamp(28px,7vw,52px);border:1px solid #ffffff22;border-radius:28px;background:#ffffff0b;box-shadow:0 24px 80px #0008;text-align:center;backdrop-filter:blur(10px)}
+.kicker{color:#c9b8ff;letter-spacing:3px;font-size:12px}.moon{font-size:48px;margin:16px 0 8px;filter:drop-shadow(0 0 18px #c9a8ff66)}h1{font-size:clamp(28px,7vw,42px);margin:12px 0;font-weight:650}.sub{color:#c8c3d5;line-height:1.9;margin:0 auto 26px;max-width:390px}.btn{border:1px solid #c8b7ff88;border-radius:999px;background:#c8b7ff;color:#171322;padding:13px 26px;font-size:15px;font-weight:700;cursor:pointer}.btn:hover{transform:translateY(-2px)}.hidden{display:none}.message{margin-top:28px;padding-top:24px;border-top:1px solid #ffffff20;line-height:2.1;color:#eee9fa;white-space:pre-line}.foot{font-size:12px;color:#938ca8;margin-top:30px}.spark{position:fixed;color:#cfc0ff88;pointer-events:none;animation:float 8s ease-in-out infinite}@keyframes float{50%{transform:translateY(-18px);opacity:.45}}
+</style></head>
+<body>
+<span class="spark" style="top:12%;left:12%">✦</span><span class="spark" style="top:24%;right:10%;animation-delay:2s">✧</span><span class="spark" style="bottom:16%;left:18%;animation-delay:4s">✦</span>
+<main class="card">
+<div class="kicker">A SMALL CELEBRATION</div><div class="moon">☾</div>
+<h1>إلى صاحبة هذا اليوم</h1>
+<p class="sub">هناك أيام تمرّ عادية، وأيام تستحق أن نتوقف عندها قليلاً.<br>وهذا واحد منها.</p>
+<button class="btn" id="open" type="button">افتحي المفاجأة ✦</button>
+<section class="message hidden" id="message">أتمنى أن تحمل لكِ سنتك الجديدة لحظات تستحق التذكّر، وأياماً أخفّ وأجمل، وأشياء صغيرة ترسم ابتسامة حقيقية.
+
+عيد ميلاد سعيد، وأتمنى لكِ الخير دائماً. ✨</section>
+<div class="foot">صُنعت هذه الصفحة خصيصاً لهذا اليوم</div>
+</main>
+<script>document.getElementById('open').addEventListener('click',()=>{document.getElementById('message').classList.remove('hidden');document.getElementById('open').textContent='✨';document.getElementById('open').disabled=true;});</script>
+</body></html>
